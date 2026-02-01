@@ -1,0 +1,6 @@
+streamlit
+gradio_client
+numpy
+scipy
+matplotlib
+japanize-matplotlib
